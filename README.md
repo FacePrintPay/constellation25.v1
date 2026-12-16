@@ -178,3 +178,6 @@ constellation25/
 ## License
 
 See `LICENSE` for project licensing details and refer to [`docs/licenses-and-attributions.md`](docs/licenses-and-attributions.md) for attribution guidance.
+
+## Parental Context
+- [How the AiMetaverse Came to Life](https://aimetaverse.cloud) (`.aios/parental_context.json`)
