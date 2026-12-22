@@ -1,0 +1,25 @@
+{
+  "repo": "FacePrintPay/constellation25.v1",
+  "stack": [
+    ".java(11060)",
+    ".sh(4689)",
+    ".json(3583)",
+    ".png(2805)"
+  ],
+  "what_it_does": "Sovereign AI \u2014 constellation25 | Constellation-25",
+  "file_count": 40349,
+  "gh_pages_url": "https://faceprintpay.github.io/constellation25.v1/",
+  "total_recall_matches": [
+    "recovered://ALL-FILES/termux_home/constellation25.v1/README.md",
+    "recovered://ALL-FILES/termux_home/constellation25.v1/SECURITY.md",
+    "recovered://ALL-FILES/termux_home/constellation25.v1/plan.md",
+    "recovered://ALL-FILES/termux_home/constellation25.v1/blackboxai-1741225183777/README.md",
+    "recovered://ALL-FILES/termux_home/constellation25.v1/docs/agent-command-cheatsheet.md",
+    "recovered://ALL-FILES/termux_home/constellation25.v1/docs/architecture.md",
+    "recovered://ALL-FILES/termux_home/constellation25.v1/docs/runbook.md",
+    "recovered://ALL-FILES/termux_home/constellation25.v1/repos/1111/README.md",
+    "recovered://ALL-FILES/termux_home/constellation25.v1/repos/2026-03-20_19.48/README.md",
+    "recovered://ALL-FILES/termux_home/constellation25.v1/repos/2026-03-29_15.49/README.md"
+  ],
+  "synced_at": "2026-12-21T21:23:17.686531"
+}
