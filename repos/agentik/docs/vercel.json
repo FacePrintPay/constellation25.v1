@@ -5,7 +5,7 @@
   "cleanUrls": true,
   "trailingSlash": false,
   "routes": [
-    { "src": "/api/(.*)", "dest": "https://constellation25-nu.vercel.app/api//data/data/com.termux/files/home/archives/agentik/agentik/docs/index.html" },
-    { "src": "/(.*)", "dest": "//data/data/com.termux/files/home/archives/agentik/agentik/docs/index.html" }
+    { "src": "/api/(.*)", "dest": "https://constellation25-nu.vercel.app/api/$1" },
+    { "src": "/(.*)", "dest": "/index.html" }
   ]
 }
